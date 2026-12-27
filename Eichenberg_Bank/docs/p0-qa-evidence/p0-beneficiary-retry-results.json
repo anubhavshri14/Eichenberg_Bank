@@ -1,0 +1,109 @@
+{
+  "results": [
+    {
+      "name": "Searchable multi-select and grouped currency",
+      "width": 1440,
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "name": "Searchable single beneficiary selection",
+      "width": 1440,
+      "lang": "en",
+      "pass": true
+    }
+  ],
+  "states": [
+    {
+      "name": "dashboard",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "dashboard-edit",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "transaction-advanced",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "date-picker",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "activity-stream",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "document-centre",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "upload-dialog",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "nested-dialog",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-list",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-detail",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "mobile-demo-1440.txt",
+      "errors": []
+    }
+  ],
+  "accessibility": []
+}

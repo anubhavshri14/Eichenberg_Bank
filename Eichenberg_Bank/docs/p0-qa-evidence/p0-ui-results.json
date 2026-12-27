@@ -1,0 +1,181 @@
+{
+  "checks": [
+    {
+      "name": "Dashboard drag/drop reorder and save",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard dashboard move and reset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Page-size and numbered pagination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Last page and previous navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Header sort and Shift multi-sort",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Select all, indeterminate, selected CSV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Inline personal note persists after reload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Expandable transaction details",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Column show and hide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Autocomplete and keyboard selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Searchable multi-select dropdown and grouped choice",
+      "pass": false,
+      "detail": "Error: locator.waitFor: Error: strict mode violation: getByRole('option', { name: 'groceries', exact: true }) resolved to 2 elements:\n    1) <option value=\"groceries\">groceries</option> aka locator('#tx-category')\n    2) <button type=\"button\" role=\"option\" class=\"p0-option \" aria-selected=\"false\" id=\"tx-categories-opt-0\">groceries</button> aka locator('#tx-categories-opt-0')\n\nCall log:\n\u001b[2m  - waiting for getByRole('option', { name: 'groceries', exact: true }) to be visible\u001b[22m\n"
+    },
+    {
+      "name": "Custom date picker and native date sync",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dual ranges keyboard clamp and filter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Virtual activity stream incremental data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dependent native dropdown, multi-file chooser and drag-drop",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native discard confirmation dismiss preserves files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Nested modal preview and real batch upload",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Document detail and actual preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native alert integrity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native prompt dismiss and accept rename",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review date/time persistence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Document download exact content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "New tab shares authenticated session",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Popup window shows actual document",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Native confirm deletion cancel then accept",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Beforeunload dialog and dismiss draft navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Statement in new tab and genuine PDF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Payment searchable beneficiary, quote and nested verification frames",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Loan amount and term sliders drive quote",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cross-tab logout propagation",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "Dashboard editing",
+      "violations": []
+    },
+    {
+      "name": "Advanced filters",
+      "violations": []
+    },
+    {
+      "name": "Nested upload modal",
+      "violations": []
+    },
+    {
+      "name": "Document centre",
+      "violations": []
+    },
+    {
+      "name": "Document detail",
+      "violations": []
+    },
+    {
+      "name": "Verification frames",
+      "violations": []
+    }
+  ],
+  "pageErrors": []
+}

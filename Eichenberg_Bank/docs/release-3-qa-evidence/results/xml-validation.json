@@ -1,0 +1,16 @@
+{
+  "messages": 111,
+  "types": [
+    "camt.054",
+    "pain.002",
+    "pacs.002",
+    "pacs.003",
+    "pain.008",
+    "pacs.008",
+    "pain.001",
+    "pacs.004",
+    "camt.029",
+    "camt.056"
+  ],
+  "errors": []
+}

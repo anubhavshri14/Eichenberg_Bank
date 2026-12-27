@@ -1,0 +1,21 @@
+.p1-account-share{margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#f6f8f2}
+.p1-insights{padding:16px;border:1px solid var(--line);border-radius:10px;margin:12px 0;background:#f6f8f2}
+.p1-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.p1-metrics>div{padding:12px;background:#fffefa;border:1px solid var(--line);border-radius:8px;min-width:0}
+.p1-metrics small{display:block;color:var(--muted);font-size:12px}
+.p1-metrics strong{font-size:17px;color:var(--green);overflow-wrap:anywhere}
+.p1-chart-heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:15px}
+.p1-chart-heading h3{font-size:15px}
+.p1-chart-svg{width:100%;max-height:390px;display:block;cursor:pointer}
+.p1-insights canvas{display:block;cursor:pointer}
+.p1-chart-tooltip{padding:6px 10px;color:var(--forest);font-size:12px;background:#e8eee4;border:1px solid var(--line);border-radius:6px;margin:4px 0}
+.p1-category-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:9px}
+.p1-category-list button{justify-content:space-between;min-width:0;gap:9px;font-size:12px;overflow-wrap:anywhere}
+.p1-editor-toolbar{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 6px}
+.p1-note-editor{white-space:pre-wrap;overflow-wrap:anywhere;min-height:125px;padding:12px;background:white;border:1px solid #cbd6c8;border-radius:8px;line-height:1.65}
+.p1-note-editor:focus{outline:3px solid var(--focus);outline-offset:2px}
+.p1-context-menu{position:fixed;z-index:50;padding:5px;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 30px #102f2730;border-radius:9px;width:205px}
+.p1-context-menu button{display:block;width:100%;padding:9px 10px;min-height:36px;border-radius:5px;text-align:left;color:var(--green);font-size:13px}
+.p1-context-menu button:hover,.p1-context-menu button:focus{background:var(--sage)}
+.p1-row-actions{display:flex;gap:4px;align-items:center}
+@media(max-width:600px){.p1-metrics{grid-template-columns:1fr}.p1-category-list{grid-template-columns:1fr}.p1-insights{padding:10px}}

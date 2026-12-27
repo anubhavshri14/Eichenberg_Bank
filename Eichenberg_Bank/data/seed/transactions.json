@@ -1,0 +1,213 @@
+[
+  {
+    "id": "txn001",
+    "accountId": "acc1",
+    "date": "2026-12-24",
+    "description": "Salary · Weber GmbH",
+    "category": "income",
+    "amountMinor": 485000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0001"
+  },
+  {
+    "id": "txn002",
+    "accountId": "acc1",
+    "date": "2026-12-23",
+    "description": "REWE Markt",
+    "category": "groceries",
+    "amountMinor": -7240,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0002"
+  },
+  {
+    "id": "txn003",
+    "accountId": "acc1",
+    "date": "2026-12-22",
+    "description": "Monthly rent",
+    "category": "housing",
+    "amountMinor": -125000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0003",
+    "paymentId": "demo-payment-2"
+  },
+  {
+    "id": "txn004",
+    "accountId": "acc1",
+    "date": "2026-12-21",
+    "description": "Deutsche Bahn",
+    "category": "transport",
+    "amountMinor": -8990,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0004"
+  },
+  {
+    "id": "txn005",
+    "accountId": "acc1",
+    "date": "2026-12-20",
+    "description": "Muster Café",
+    "category": "dining",
+    "amountMinor": -1850,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0005"
+  },
+  {
+    "id": "txn006",
+    "accountId": "acc1",
+    "date": "2026-12-19",
+    "description": "Pharmacy",
+    "category": "health",
+    "amountMinor": -3275,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0006"
+  },
+  {
+    "id": "txn007",
+    "accountId": "acc1",
+    "date": "2026-12-18",
+    "description": "Online purchase",
+    "category": "shopping",
+    "amountMinor": -12500,
+    "currency": "EUR",
+    "status": "pending",
+    "reference": "EB-R1-0007"
+  },
+  {
+    "id": "txn008",
+    "accountId": "acc1",
+    "date": "2026-12-16",
+    "description": "Fitness Studio",
+    "category": "leisure",
+    "amountMinor": -3900,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0008"
+  },
+  {
+    "id": "txn009",
+    "accountId": "acc1",
+    "date": "2026-12-14",
+    "description": "Energy bill",
+    "category": "utilities",
+    "amountMinor": -9600,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0009"
+  },
+  {
+    "id": "txn010",
+    "accountId": "acc1",
+    "date": "2026-12-12",
+    "description": "Bookshop",
+    "category": "shopping",
+    "amountMinor": -4595,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0010"
+  },
+  {
+    "id": "txn011",
+    "accountId": "acc1",
+    "date": "2026-12-09",
+    "description": "Restaurant",
+    "category": "dining",
+    "amountMinor": -6800,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0011"
+  },
+  {
+    "id": "txn012",
+    "accountId": "acc1",
+    "date": "2026-12-04",
+    "description": "Freelance income",
+    "category": "income",
+    "amountMinor": 35000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0012"
+  },
+  {
+    "id": "txn013",
+    "accountId": "acc1",
+    "date": "2026-11-28",
+    "description": "Internet subscription",
+    "category": "utilities",
+    "amountMinor": -4499,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0013"
+  },
+  {
+    "id": "txn014",
+    "accountId": "acc1",
+    "date": "2026-11-24",
+    "description": "Salary · Weber GmbH",
+    "category": "income",
+    "amountMinor": 485000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0014"
+  },
+  {
+    "id": "txn015",
+    "accountId": "acc1",
+    "date": "2026-11-22",
+    "description": "Monthly rent",
+    "category": "housing",
+    "amountMinor": -125000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0015",
+    "paymentId": "demo-payment-1"
+  },
+  {
+    "id": "txn021",
+    "accountId": "acc2",
+    "date": "2026-12-15",
+    "description": "Savings transfer",
+    "category": "transfer",
+    "amountMinor": 100000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0021"
+  },
+  {
+    "id": "txn022",
+    "accountId": "acc3",
+    "date": "2026-12-12",
+    "description": "Wallet credit",
+    "category": "transfer",
+    "amountMinor": 540000,
+    "currency": "USD",
+    "status": "booked",
+    "reference": "EB-R1-0022"
+  },
+  {
+    "id": "txn023",
+    "accountId": "acc4",
+    "date": "2026-12-21",
+    "description": "Private account credit",
+    "category": "income",
+    "amountMinor": 750000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0023"
+  },
+  {
+    "id": "txn024",
+    "accountId": "acc5",
+    "date": "2026-12-22",
+    "description": "Client invoice settlement",
+    "category": "income",
+    "amountMinor": 1250000,
+    "currency": "EUR",
+    "status": "booked",
+    "reference": "EB-R1-0024"
+  }
+]

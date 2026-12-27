@@ -1,0 +1,58 @@
+[
+  {
+    "label": "corporate overview",
+    "violations": []
+  },
+  {
+    "label": "corporate team",
+    "violations": []
+  },
+  {
+    "label": "payroll builder",
+    "violations": []
+  },
+  {
+    "label": "batch builder",
+    "violations": []
+  },
+  {
+    "label": "corporate approval",
+    "violations": []
+  },
+  {
+    "label": "corporate ops batch",
+    "violations": []
+  },
+  {
+    "label": "XML preview",
+    "violations": []
+  },
+  {
+    "label": "retail products overview",
+    "violations": []
+  },
+  {
+    "label": "savings goal",
+    "violations": []
+  },
+  {
+    "label": "deposit quote",
+    "violations": []
+  },
+  {
+    "label": "loan quote",
+    "violations": []
+  },
+  {
+    "label": "loan operations",
+    "violations": []
+  },
+  {
+    "label": "private trade preview",
+    "violations": []
+  },
+  {
+    "label": "product reconciliation",
+    "violations": []
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "name": "retail.customer login",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "retail.customer MFA",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "private.customer login",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "private.customer MFA",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "business.viewer login",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "business.viewer MFA",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "ops.admin login",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "ops.admin MFA",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "page one",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "page two",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Page size and disjoint page boundaries",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Multi-column sorting",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Ascending descriptions",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Amount category and currency filter",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "All rows satisfy filters",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Invalid amount range",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Reject invalid sort",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Reject invalid page size",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Suggestions",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Suggestions reflect owned transactions",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Selected CSV",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Exactly two selected rows",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Note creation",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Note retrieval",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Note persists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Cross-customer note denied",
+    "pass": true,
+    "detail": "404 expected 404"
+  },
+  {
+    "name": "Note clear",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Viewer note denied",
+    "pass": true,
+    "detail": "403 expected 403"
+  },
+  {
+    "name": "Save order",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Read layout",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Layout persists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Other customer layout",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Separate layout",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject duplicate order",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Batch document upload",
+    "pass": true,
+    "detail": "201 expected 201"
+  },
+  {
+    "name": "Two created with metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Document detail",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Text preview and integrity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Document download",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Exact bytes and attachment",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject duplicate upload",
+    "pass": true,
+    "detail": "409 expected 409"
+  },
+  {
+    "name": "Reject invalid file type atomic batch",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "List after invalid batch",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Atomic rejection",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject wrong document kind",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "Reject spoofed PDF",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "Reject XML with DTD",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "Reject exceeded file count",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Reject bad encoding",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "Cross-customer document denied",
+    "pass": true,
+    "detail": "404 expected 404"
+  },
+  {
+    "name": "Cross-customer download denied",
+    "pass": true,
+    "detail": "404 expected 404"
+  },
+  {
+    "name": "Staff document access denied",
+    "pass": true,
+    "detail": "403 expected 403"
+  },
+  {
+    "name": "Viewer upload denied",
+    "pass": true,
+    "detail": "403 expected 403"
+  },
+  {
+    "name": "Rename and review date/time",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Read review plan",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "All changes persisted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject extension change",
+    "pass": true,
+    "detail": "422 expected 422"
+  },
+  {
+    "name": "Reject incomplete date/time",
+    "pass": true,
+    "detail": "400 expected 400"
+  },
+  {
+    "name": "Delete document",
+    "pass": true,
+    "detail": "204 expected 204"
+  },
+  {
+    "name": "Deleted document absent",
+    "pass": true,
+    "detail": "404 expected 404"
+  },
+  {
+    "name": "Local verification frame /verification-frame/provider.html",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Same-origin restricted frame /verification-frame/provider.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Local verification frame /verification-frame/challenge.html",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Same-origin restricted frame /verification-frame/challenge.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Local verification frame /verification-frame/info.html",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Same-origin restricted frame /verification-frame/info.html",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Normal page",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "Normal page cannot be framed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "OpenAPI documentation",
+    "pass": true,
+    "detail": "200 expected 200"
+  },
+  {
+    "name": "P0 paths in spec",
+    "pass": true,
+    "detail": ""
+  }
+]

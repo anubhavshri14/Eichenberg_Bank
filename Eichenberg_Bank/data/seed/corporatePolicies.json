@@ -1,0 +1,18 @@
+[
+  {
+    "id": "c1003",
+    "customerId": "c1003",
+    "singleLimitMinor": 5000000,
+    "batchLimitMinor": 10000000,
+    "dailyLimitMinor": 15000000,
+    "dualApprovalThresholdMinor": 1000000
+  },
+  {
+    "id": "c1004",
+    "customerId": "c1004",
+    "singleLimitMinor": 5000000,
+    "batchLimitMinor": 10000000,
+    "dailyLimitMinor": 15000000,
+    "dualApprovalThresholdMinor": 1000000
+  }
+]

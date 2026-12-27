@@ -1,0 +1,26 @@
+[
+  {
+    "id": "review1",
+    "customerId": "c1001",
+    "status": "pending",
+    "risk": "standard",
+    "note": "Synthetic profile review",
+    "updatedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "review2",
+    "customerId": "c1002",
+    "status": "approved",
+    "risk": "standard",
+    "note": "Demo review completed",
+    "updatedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "review3",
+    "customerId": "c1003",
+    "status": "pending",
+    "risk": "elevated",
+    "note": "Business profile review",
+    "updatedAt": "2026-12-01T09:00:00Z"
+  }
+]

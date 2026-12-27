@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Health / all Release 4–5 OpenAPI paths and schemas",
+    "status": "PASS"
+  },
+  {
+    "name": "Ten seeded users can authenticate; corporate roles exposed",
+    "status": "PASS"
+  },
+  {
+    "name": "Authentication, role and tenant isolation",
+    "status": "PASS"
+  },
+  {
+    "name": "Delegate cannot bypass batch workflow using retail endpoints",
+    "status": "PASS"
+  },
+  {
+    "name": "Delegated profile cannot rename company",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner team create, login, update role and revoke session",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner protection and cross-tenant member isolation",
+    "status": "PASS"
+  },
+  {
+    "name": "Employee directory validation, creation and update",
+    "status": "PASS"
+  },
+  {
+    "name": "Policy validation and authorized update",
+    "status": "PASS"
+  },
+  {
+    "name": "Create batch, immutable payload idempotency and unchanged balance",
+    "status": "PASS"
+  },
+  {
+    "name": "Draft invalid source, limits, date and unauthorized recipient rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "Multi-transaction pain.001 validates against actual XSD",
+    "status": "PASS"
+  },
+  {
+    "name": "Submit requires creator; dual threshold snapshots policy",
+    "status": "PASS"
+  },
+  {
+    "name": "No self approval, viewer/second-stage role blocked",
+    "status": "PASS"
+  },
+  {
+    "name": "Bound approval challenge, invalid code, cross-user and replay protections",
+    "status": "PASS"
+  },
+  {
+    "name": "Second-stage approval uses distinct actor; no funds reserved before release",
+    "status": "PASS"
+  },
+  {
+    "name": "Release reserves all approved items; duplicate release rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "Clearing settlement books each item once; aggregate pain.002 valid",
+    "status": "PASS"
+  },
+  {
+    "name": "Single approval path and rejection reason",
+    "status": "PASS"
+  },
+  {
+    "name": "Cancellation before clearing leaves funds unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "Payroll roster snapshot, dual approval and duplicate period blocked",
+    "status": "PASS"
+  },
+  {
+    "name": "Changed employee roster produces row-level failure with remaining rows paid",
+    "status": "PASS"
+  },
+  {
+    "name": "XML preview checks transaction count/control sum, duplicates and wrong tenant",
+    "status": "PASS"
+  },
+  {
+    "name": "Cross-channel single/batch duplicate identifiers cannot double-submit",
+    "status": "PASS"
+  },
+  {
+    "name": "Fresh multi-transfer XML import, future execution and admin simulation",
+    "status": "PASS"
+  },
+  {
+    "name": "Daily limit checks aggregate released batches, including signed approvals",
+    "status": "PASS"
+  },
+  {
+    "name": "Tighter approval policy after approval prevents release with too few signers",
+    "status": "PASS"
+  },
+  {
+    "name": "Insufficient funds creates mixed batch without overdraft",
+    "status": "PASS"
+  },
+  {
+    "name": "Audit scope and operation records",
+    "status": "PASS"
+  },
+  {
+    "name": "Role-based personal and private products; account isolation",
+    "status": "PASS"
+  },
+  {
+    "name": "Savings goal creation and funding posts balanced debit once",
+    "status": "PASS"
+  },
+  {
+    "name": "Savings goal insufficient/foreign withdrawal, close nonzero blocked; withdraw and close",
+    "status": "PASS"
+  },
+  {
+    "name": "Fixed deposit quote, debit and replay; stale expected rate rejected",
+    "status": "PASS"
+  },
+  {
+    "name": "Early deposit closure pays principal only and no duplicate payout",
+    "status": "PASS"
+  },
+  {
+    "name": "Maturity before due is no-op; matured payout includes interest exactly once",
+    "status": "PASS"
+  },
+  {
+    "name": "Loan amortization quote exactly sums principal, rounding and final zero",
+    "status": "PASS"
+  },
+  {
+    "name": "Loan operations approve, disburse once, and customer audit/history",
+    "status": "PASS"
+  },
+  {
+    "name": "Loan repayment idempotency, sequence and owner isolation",
+    "status": "PASS"
+  },
+  {
+    "name": "All remaining installments close loan and zero subledger",
+    "status": "PASS"
+  },
+  {
+    "name": "Loan decline is terminal and never credits principal",
+    "status": "PASS"
+  },
+  {
+    "name": "Private investment buy, idempotent cash and integer cost basis",
+    "status": "PASS"
+  },
+  {
+    "name": "Price update yields unrealized P/L, stale quote cannot book trade",
+    "status": "PASS"
+  },
+  {
+    "name": "Overselling rejected; partial sale realizes exact gain; final sale closes units",
+    "status": "PASS"
+  },
+  {
+    "name": "Persistence across actual restart: corporate batches, all products, JWT sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "Reset restores new collections, seeded employees, products and isolated company",
+    "status": "PASS"
+  }
+]

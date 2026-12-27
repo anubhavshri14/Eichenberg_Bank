@@ -1,0 +1,88 @@
+[
+  {
+    "id": "u1001",
+    "username": "retail.customer",
+    "customerId": "c1001",
+    "name": "Anna Müller",
+    "role": "retail",
+    "email": "anna.mueller@example.invalid"
+  },
+  {
+    "id": "u1002",
+    "username": "private.customer",
+    "customerId": "c1002",
+    "name": "Klaus Weber",
+    "role": "private",
+    "email": "klaus.weber@example.invalid"
+  },
+  {
+    "id": "u1003",
+    "username": "business.customer",
+    "customerId": "c1003",
+    "name": "Weber Design GmbH",
+    "role": "business",
+    "email": "finance@example.invalid",
+    "corporateRole": "owner"
+  },
+  {
+    "id": "u1004",
+    "username": "advisor",
+    "customerId": null,
+    "name": "Sabine Fischer",
+    "role": "advisor",
+    "email": "advisor@example.invalid"
+  },
+  {
+    "id": "u1005",
+    "username": "ops.admin",
+    "customerId": null,
+    "name": "Operations Admin",
+    "role": "admin",
+    "email": "ops@example.invalid"
+  },
+  {
+    "id": "u1006",
+    "username": "business.maker",
+    "customerId": "c1003",
+    "name": "Lena Hoffmann",
+    "role": "business",
+    "corporateRole": "maker",
+    "email": "maker@example.invalid"
+  },
+  {
+    "id": "u1007",
+    "username": "business.checker",
+    "customerId": "c1003",
+    "name": "Jonas Richter",
+    "role": "business",
+    "corporateRole": "checker",
+    "email": "checker@example.invalid"
+  },
+  {
+    "id": "u1008",
+    "username": "business.approver",
+    "customerId": "c1003",
+    "name": "Miriam Vogel",
+    "role": "business",
+    "corporateRole": "approver",
+    "email": "approver@example.invalid"
+  },
+  {
+    "id": "u1009",
+    "username": "business.viewer",
+    "customerId": "c1003",
+    "name": "David Braun",
+    "role": "business",
+    "corporateRole": "viewer",
+    "email": "viewer@example.invalid"
+  },
+  {
+    "id": "u1010",
+    "username": "business.other",
+    "customerId": "c1004",
+    "name": "Alpine Studio GmbH",
+    "role": "business",
+    "corporateRole": "owner",
+    "email": "alpine@example.invalid"
+  }
+]

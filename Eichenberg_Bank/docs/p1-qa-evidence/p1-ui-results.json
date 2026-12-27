@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "name": "Nested open shadow roots and reveal / hide actual IBAN",
+      "pass": true
+    },
+    {
+      "name": "Context menu right-click, Escape and keyboard selection",
+      "pass": true
+    },
+    {
+      "name": "Context menu actual details",
+      "pass": true
+    },
+    {
+      "name": "Canvas real chart and tooltip, SVG mode and category drill-down",
+      "pass": true
+    },
+    {
+      "name": "Native keyboard accessible category buttons",
+      "pass": true
+    },
+    {
+      "name": "Upload and formatted contenteditable note saved and reloaded",
+      "pass": true
+    },
+    {
+      "name": "Rich note discard and plain-text literal handling",
+      "pass": true
+    },
+    {
+      "name": "Fault 503 shows error then Retry restores list",
+      "pass": true
+    },
+    {
+      "name": "Large data UI pagination and bounded virtual stream",
+      "pass": true
+    },
+    {
+      "name": "Responsive account width 390",
+      "pass": true
+    },
+    {
+      "name": "Responsive insights width 390",
+      "pass": true
+    },
+    {
+      "name": "Responsive account width 320",
+      "pass": true
+    },
+    {
+      "name": "Responsive insights width 320",
+      "pass": true
+    },
+    {
+      "name": "Responsive account width 768",
+      "pass": true
+    },
+    {
+      "name": "Responsive insights width 768",
+      "pass": true
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "Shadow account details",
+      "violations": []
+    },
+    {
+      "name": "Canvas chart",
+      "violations": []
+    },
+    {
+      "name": "Review note editor",
+      "violations": []
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "emp1",
+    "customerId": "c1003",
+    "name": "Lena Hoffmann",
+    "salaryMinor": 320000,
+    "iban": "DE67 0000 0000 0000 0040 01",
+    "active": true
+  },
+  {
+    "id": "emp2",
+    "customerId": "c1003",
+    "name": "Jonas Richter",
+    "salaryMinor": 380000,
+    "iban": "DE40 0000 0000 0000 0040 02",
+    "active": true
+  },
+  {
+    "id": "emp3",
+    "customerId": "c1003",
+    "name": "Miriam Vogel",
+    "salaryMinor": 450000,
+    "iban": "DE13 0000 0000 0000 0040 03",
+    "active": true
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ben1",
+    "customerId": "c1001",
+    "name": "Max Mustermann",
+    "iban": "DE88 0000 0000 0000 0011 01",
+    "country": "DE",
+    "currency": "EUR",
+    "nickname": "Family",
+    "status": "verified"
+  },
+  {
+    "id": "ben2",
+    "customerId": "c1001",
+    "name": "Alex Morgan",
+    "iban": "GB19 DEMO 0000 0000 0000 01",
+    "country": "GB",
+    "currency": "GBP",
+    "nickname": "International",
+    "status": "unverified"
+  },
+  {
+    "id": "ben3",
+    "customerId": "c1002",
+    "name": "Clara Weber",
+    "iban": "DE61 0000 0000 0000 0011 02",
+    "country": "DE",
+    "currency": "EUR",
+    "nickname": "Family",
+    "status": "verified"
+  },
+  {
+    "id": "ben4",
+    "customerId": "c1001",
+    "name": "Klaus Weber",
+    "iban": "DE97 0000 0000 0000 0054 01",
+    "country": "DE",
+    "currency": "EUR",
+    "nickname": "Internal demo",
+    "status": "verified"
+  },
+  {
+    "id": "ben5",
+    "customerId": "c1003",
+    "name": "Muster Office Supplies",
+    "iban": "DE34 0000 0000 0000 0011 03",
+    "country": "DE",
+    "currency": "EUR",
+    "nickname": "Supplier",
+    "status": "verified"
+  }
+]

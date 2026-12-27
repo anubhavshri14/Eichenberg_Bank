@@ -1,0 +1,3124 @@
+{
+  "states": [
+    {
+      "label": "en-1440-home",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Banking without borders.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-home",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Banking without borders.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-personal",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Personal banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-private",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Private banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-personal",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Personal banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-business",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Business banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Private banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-currency",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Currency converter",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Business banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-help",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Help centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-currency",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Currency converter",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-login",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Welcome back.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-register",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Open a demo account.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-help",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Help centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-forgot-password",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Reset your password.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-login",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome back.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-register",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Open a demo account.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-forgot-password",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Reset your password.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-home",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Banking without borders.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-home",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Banking ohne Grenzen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-personal",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Privatkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-personal",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Personal banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-private",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Private banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-private",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Private banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-business",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Business banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-business",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Geschäftskunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-currency",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Währungsrechner",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-currency",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Currency converter",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-help",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Hilfe-Center",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-help",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Help centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-login",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Willkommen zurück.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-login",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Welcome back.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-register",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Demo-Konto eröffnen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-register",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Open a demo account.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-forgot-password",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Passwort zurücksetzen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1920-forgot-password",
+      "pass": true,
+      "width": 1920,
+      "scrollWidth": 1920,
+      "heading": "Reset your password.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-home",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Banking ohne Grenzen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-personal",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Privatkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-private",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Private banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-business",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Geschäftskunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-currency",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Währungsrechner",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-help",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Hilfe-Center",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-login",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Willkommen zurück.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-register",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Demo-Konto eröffnen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-forgot-password",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Passwort zurücksetzen.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "desktop-login-demo-picker",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome back.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "desktop-mfa",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Verify your identity.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Weber.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Klaus.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-accounts",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Your accounts",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Anna.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products-goals",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products-deposits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products-loans",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-supplier",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-accounts",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Your accounts",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-private-customer-products-investments",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-xml",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-accounts-acc1",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Everyday account",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-payroll",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-transactions",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-accounts",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Your accounts",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-all",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-transactions",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-queued",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-review",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-all",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-scheduled",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-queued",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-standing",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-review",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-settled",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-scheduled",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-new",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "New payment",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-standing",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-payments-settled",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-cards",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Cards",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-import",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Import payment XML",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-mandates",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Direct debits",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-demo-payment-1",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Max Mustermann",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-disputes",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Card disputes",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-beneficiaries",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Beneficiaries",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-cards",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Cards",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-messages",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Messages",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-mandates",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Direct debits",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-settings",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Settings",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-disputes",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Card disputes",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-customer-security",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Security centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-beneficiaries",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Beneficiaries",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-messages",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Messages",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-settings",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Settings",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-security",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Security centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-products",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-products-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-products-goals",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-products-deposits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-retail-customer-products-loans",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-supplier",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-xml",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-payroll",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-approver-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-checker-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-accounts",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Your accounts",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-transactions",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-maker-messages",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Messages",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Operations.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Alpine.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-overview",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-batches",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-queue",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-supplier",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-schedule",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-xml",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-mandates",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-viewer-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-payroll",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-disputes",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-team",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-reconcile",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-employees",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Payment operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-limits",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-corporate-ops",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-business-other-corporate-audit",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Corporate banking",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-product-ops",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Product operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-product-ops-loans",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Product operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-product-ops-maturities",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Product operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-product-ops-prices",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Product operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-product-ops-reconciliation",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Product operations",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-payment-messages",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Message explorer",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-customer-reviews",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Customer reviews",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-settings",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Settings",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-ops-admin-security",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Security centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-advisor-dashboard",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Sabine.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-advisor-customer-reviews",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Customer reviews",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-advisor-settings",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Settings",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-1440-advisor-security",
+      "pass": true,
+      "width": 1440,
+      "scrollWidth": 1440,
+      "heading": "Security centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-dashboard",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Willkommen, Weber.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-dashboard",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Willkommen, Anna.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-accounts",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Ihre Konten",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-transactions",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Umsätze",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-overview",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-batches",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-all",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-supplier",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-queued",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-xml",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-review",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-payroll",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-scheduled",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-team",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-standing",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-settled",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-employees",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-limits",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-new",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Neue Zahlung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-business-customer-corporate-audit",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkunden",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-payments-import",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Zahlungs-XML importieren",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-cards",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Karten",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-beneficiaries",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Empfänger",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-products",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-products-overview",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-products-goals",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-products-deposits",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-products-loans",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-320-retail-customer-settings",
+      "pass": true,
+      "width": 320,
+      "scrollWidth": 320,
+      "heading": "Einstellungen",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-dashboard",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Willkommen, Operations.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-dashboard",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Willkommen, Anna.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products-overview",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products-goals",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-accounts",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Ihre Konten",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products-deposits",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-queue",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-transactions",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Umsätze",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-schedule",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products-loans",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-payments-new",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Neue Zahlung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-mandates",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-private-customer-products-investments",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-products",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-disputes",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-products-overview",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-reconcile",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-products-goals",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-operations-audit",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Zahlungsverkehr",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-products-deposits",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-corporate-ops",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Firmenkundengeschäft",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-768-retail-customer-products-loans",
+      "pass": true,
+      "width": 768,
+      "scrollWidth": 768,
+      "heading": "Finanzprodukte",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-product-ops",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Produktverwaltung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-product-ops-loans",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Produktverwaltung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-product-ops-maturities",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Produktverwaltung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-product-ops-prices",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Produktverwaltung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-product-ops-reconciliation",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Produktverwaltung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-payment-messages",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Nachrichten-Explorer",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "de-390-ops-admin-customer-reviews",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Kundenprüfung",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "en 390 footer links grouped",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "name": "en 1440 footer links grouped",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "name": "en 390 currency conversion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 390 FAQ works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1440 currency conversion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1440 FAQ works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1920 footer links grouped",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "name": "de 320 footer links grouped",
+      "pass": true,
+      "detail": "20"
+    },
+    {
+      "name": "de 320 currency conversion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1920 currency conversion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de 320 FAQ works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1920 FAQ works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de 768 footer links grouped",
+      "pass": true,
+      "detail": "26"
+    },
+    {
+      "name": "de 768 currency conversion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de 768 FAQ works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "private.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "private.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-retail-customer balance hide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-retail-customer balance show",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-private-customer sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-customer sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-retail-customer sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.maker demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.checker demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.approver demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.maker login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.approver login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.checker login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-approver sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-checker sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-maker sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.viewer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops.admin demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.other demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.viewer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops.admin login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.other login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-viewer sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-business-other sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-ops-admin sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "advisor demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "advisor login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-1440-advisor sidebar route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "business.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-390-business-customer mobile menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-390-business-customer mobile menu close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-320-retail-customer balance hide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-320-retail-customer balance show",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-320-retail-customer mobile menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-320-retail-customer mobile menu close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "private.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops.admin demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "private.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ops.admin login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-390-ops-admin mobile menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-390-ops-admin mobile menu close",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-768-retail-customer balance hide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-768-retail-customer balance show",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "de-768-retail-customer sidebar route",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "accessibility": [
+    {
+      "label": "en-1440-home",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".public-header-inner > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".footer-top > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "en-1440-currency",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".public-header-inner > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".footer-top > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "en-1440-help",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".public-header-inner > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            },
+            {
+              "target": [
+                ".footer-top > a[href=\"/\"][aria-label=\"Eichenberg Bank\"]"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "en-1440-login",
+      "violations": []
+    },
+    {
+      "label": "desktop-mfa",
+      "violations": []
+    },
+    {
+      "label": "en-1440-business-customer-corporate",
+      "violations": []
+    },
+    {
+      "label": "en-1440-retail-customer-dashboard",
+      "violations": []
+    },
+    {
+      "label": "en-1440-retail-customer-transactions",
+      "violations": []
+    },
+    {
+      "label": "en-1440-retail-customer-payments-new",
+      "violations": []
+    },
+    {
+      "label": "en-1440-retail-customer-products",
+      "violations": []
+    },
+    {
+      "label": "en-1440-ops-admin-operations",
+      "violations": []
+    },
+    {
+      "label": "de-390-business-customer-corporate",
+      "violations": []
+    }
+  ],
+  "pageErrors": [],
+  "badResponses": [
+    {
+      "url": "http://127.0.0.1:3119/api/auth/verify",
+      "status": 400
+    }
+  ],
+  "failures": [
+    {
+      "role": "retail.customer",
+      "w": 390,
+      "lang": "en",
+      "error": "TimeoutError: page.waitForURL: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/dashboard\" until \"load\"\n============================================================"
+    }
+  ]
+}

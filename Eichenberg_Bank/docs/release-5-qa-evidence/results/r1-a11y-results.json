@@ -1,0 +1,62 @@
+[
+  {
+    "screen": "/",
+    "violations": []
+  },
+  {
+    "screen": "/login",
+    "violations": []
+  },
+  {
+    "screen": "/register",
+    "violations": []
+  },
+  {
+    "screen": "/forgot-password",
+    "violations": []
+  },
+  {
+    "screen": "/personal",
+    "violations": []
+  },
+  {
+    "screen": "/currency",
+    "violations": []
+  },
+  {
+    "screen": "/help",
+    "violations": []
+  },
+  {
+    "screen": "/dashboard",
+    "violations": []
+  },
+  {
+    "screen": "/accounts",
+    "violations": []
+  },
+  {
+    "screen": "/accounts/acc1",
+    "violations": []
+  },
+  {
+    "screen": "/transactions",
+    "violations": []
+  },
+  {
+    "screen": "/beneficiaries",
+    "violations": []
+  },
+  {
+    "screen": "/messages",
+    "violations": []
+  },
+  {
+    "screen": "/settings",
+    "violations": []
+  },
+  {
+    "screen": "/security",
+    "violations": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "c1001",
+    "name": "Anna Müller",
+    "email": "anna.mueller@example.invalid",
+    "country": "DE",
+    "language": "en",
+    "customerType": "retail"
+  },
+  {
+    "id": "c1002",
+    "name": "Klaus Weber",
+    "email": "klaus.weber@example.invalid",
+    "country": "DE",
+    "language": "de",
+    "customerType": "private"
+  },
+  {
+    "id": "c1003",
+    "name": "Weber Design GmbH",
+    "email": "finance@example.invalid",
+    "country": "DE",
+    "language": "en",
+    "customerType": "business"
+  },
+  {
+    "id": "c1004",
+    "name": "Alpine Studio GmbH",
+    "email": "alpine@example.invalid",
+    "country": "DE",
+    "language": "en",
+    "customerType": "business"
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Health and OpenAPI version 3; all workflows documented",
+    "status": "PASS"
+  },
+  {
+    "name": "Authenticate retail, private, admin, advisor and business independently",
+    "status": "PASS"
+  },
+  {
+    "name": "Checksum-valid fixtures, DE/GB length and synthetic identifiers",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer/staff/unauthenticated role boundary",
+    "status": "PASS"
+  },
+  {
+    "name": "Initial baseline reconciles",
+    "status": "PASS"
+  },
+  {
+    "name": "SEPA quote, fee zero, balance unchanged",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject non-owner source and beneficiary",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject savings, currency wallet, unverified beneficiary, malformed amount",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject insufficient available funds and payment above limit",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject past and invalid instant/standing scheduling",
+    "status": "PASS"
+  },
+  {
+    "name": "Create idempotent draft; same key replay; differing payload conflict",
+    "status": "PASS"
+  },
+  {
+    "name": "Concurrent same-key requests create exactly one draft",
+    "status": "PASS"
+  },
+  {
+    "name": "Object ownership: private user cannot access retail draft or challenge",
+    "status": "PASS"
+  },
+  {
+    "name": "Bound OTP rejects incorrect code and wrong payment",
+    "status": "PASS"
+  },
+  {
+    "name": "Reservation affects available but not booked balance; messages correlated",
+    "status": "PASS"
+  },
+  {
+    "name": "Settle queued payment exactly once; debit booked and reservation released",
+    "status": "PASS"
+  },
+  {
+    "name": "Booked transfer in transaction API and camt.054",
+    "status": "PASS"
+  },
+  {
+    "name": "Internal SEPA instant: atomic source debit and destination credit",
+    "status": "PASS"
+  },
+  {
+    "name": "Internal return links original transaction and reverses both sides",
+    "status": "PASS"
+  },
+  {
+    "name": "Cancellation request on queued payment; settlement blocked until resolution",
+    "status": "PASS"
+  },
+  {
+    "name": "Accept cancellation, release funds, emit camt.029; no debit",
+    "status": "PASS"
+  },
+  {
+    "name": "Decline cancellation then settle",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations reject queued payment, release reservation and emit RJCT",
+    "status": "PASS"
+  },
+  {
+    "name": "Large SEPA requires administrator review; unauthorized role denied",
+    "status": "PASS"
+  },
+  {
+    "name": "Verify non-EUR beneficiary for international transfer",
+    "status": "PASS"
+  },
+  {
+    "name": "FX quote, fixed fee, UETR, approval and EUR booking",
+    "status": "PASS"
+  },
+  {
+    "name": "FX full return reverses source and fee plus foreign clearing journal",
+    "status": "PASS"
+  },
+  {
+    "name": "Scheduled one-off does not reserve until run date",
+    "status": "PASS"
+  },
+  {
+    "name": "Standing order weekly child created once, parent advances, cancellable",
+    "status": "PASS"
+  },
+  {
+    "name": "Funds rechecked on authorization after another reservation",
+    "status": "PASS"
+  },
+  {
+    "name": "XML sample generated, actual official XSD and business validation pass",
+    "status": "PASS"
+  },
+  {
+    "name": "Reject malformed XML, wrong namespace, DTD/external entity and missing required fields",
+    "status": "PASS"
+  },
+  {
+    "name": "Schema-valid but business-invalid control sum, count, IBAN and ownership",
+    "status": "PASS"
+  },
+  {
+    "name": "Import authentic XML, idempotent replay and same MsgId conflict",
+    "status": "PASS"
+  },
+  {
+    "name": "XML message authorization: no cross-customer message download",
+    "status": "PASS"
+  },
+  {
+    "name": "Validate card freeze and unfreeze; decline frozen purchase",
+    "status": "PASS"
+  },
+  {
+    "name": "Card online/international controls and daily limit enforced",
+    "status": "PASS"
+  },
+  {
+    "name": "Booked card charge; same-key replay no duplicate debit",
+    "status": "PASS"
+  },
+  {
+    "name": "Issue virtual card, limit 3 cards and irreversible closure",
+    "status": "PASS"
+  },
+  {
+    "name": "Dispute is limited to owned booked card purchase; duplicate blocked",
+    "status": "PASS"
+  },
+  {
+    "name": "Administrator resolves refund once and restores funds",
+    "status": "PASS"
+  },
+  {
+    "name": "Create direct debit mandate, require consent, bound authorization",
+    "status": "PASS"
+  },
+  {
+    "name": "Collect SEPA direct debit, duplicate collection blocked, settle and emit messages",
+    "status": "PASS"
+  },
+  {
+    "name": "Cancel mandate, prevent additional collections",
+    "status": "PASS"
+  },
+  {
+    "name": "Advisor reviews and administrator approves customer; customer cannot access dossier",
+    "status": "PASS"
+  },
+  {
+    "name": "Message explorer filter, correlation search and pagination",
+    "status": "PASS"
+  },
+  {
+    "name": "All generated ISO messages individually validate against pinned official XSDs",
+    "status": "PASS"
+  },
+  {
+    "name": "camt.052 and camt.053 booked balances and XSD; cross-owner rejection",
+    "status": "PASS"
+  },
+  {
+    "name": "Accounting reconciliation checks actual booked sums, holds, journal conservation",
+    "status": "PASS"
+  },
+  {
+    "name": "Audit trail contains payment and card and customer events",
+    "status": "PASS"
+  },
+  {
+    "name": "Actual server restart retains reservations/payment data, sessions and journals",
+    "status": "PASS"
+  },
+  {
+    "name": "Simulated interruption recovery: durable redo journal replay on startup",
+    "status": "PASS"
+  },
+  {
+    "name": "Reset restores original funds and clears mutations; old token revoked",
+    "status": "PASS"
+  }
+]

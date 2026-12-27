@@ -1,0 +1,162 @@
+[
+  {
+    "id": "U01",
+    "name": "Public homepage renders with brand, headline and CTA",
+    "status": "PASS"
+  },
+  {
+    "id": "U02",
+    "name": "Public personal, private and business product navigation",
+    "status": "PASS"
+  },
+  {
+    "id": "U03",
+    "name": "Homepage currency converter fixed-rate calculation",
+    "status": "PASS"
+  },
+  {
+    "id": "U04",
+    "name": "Help FAQ opens and API explorer reachable",
+    "status": "PASS"
+  },
+  {
+    "id": "U05",
+    "name": "Direct unauthenticated protected route redirects to login",
+    "status": "PASS"
+  },
+  {
+    "id": "U06",
+    "name": "Login invalid credentials show error",
+    "status": "PASS"
+  },
+  {
+    "id": "U07",
+    "name": "Password visibility toggles and demo autofill",
+    "status": "PASS"
+  },
+  {
+    "id": "U08",
+    "name": "MFA rejects incorrect OTP then accepts correct code",
+    "status": "PASS"
+  },
+  {
+    "id": "U09",
+    "name": "Dashboard balance toggle affects total and account rows",
+    "status": "PASS"
+  },
+  {
+    "id": "U10",
+    "name": "Accounts list and account detail",
+    "status": "PASS"
+  },
+  {
+    "id": "U11",
+    "name": "PDF download from account detail",
+    "status": "PASS"
+  },
+  {
+    "id": "U12",
+    "name": "Account-specific transactions route and pagination",
+    "status": "PASS"
+  },
+  {
+    "id": "U13",
+    "name": "Search, status, category, date and sort controls",
+    "status": "PASS"
+  },
+  {
+    "id": "U14",
+    "name": "Search no matches and reset filters restores data",
+    "status": "PASS"
+  },
+  {
+    "id": "U15",
+    "name": "CSV download honors active search filter",
+    "status": "PASS"
+  },
+  {
+    "id": "U16",
+    "name": "Beneficiary create and validation",
+    "status": "PASS"
+  },
+  {
+    "id": "U17",
+    "name": "Beneficiary verification, edit and delete confirmation",
+    "status": "PASS"
+  },
+  {
+    "id": "U18",
+    "name": "Message mark read, unread filter",
+    "status": "PASS"
+  },
+  {
+    "id": "U19",
+    "name": "Profile update persists; language toggles German and English",
+    "status": "PASS"
+  },
+  {
+    "id": "U20",
+    "name": "Session survives page refresh and back/forward navigation",
+    "status": "PASS"
+  },
+  {
+    "id": "U21",
+    "name": "Security history includes successful login",
+    "status": "PASS"
+  },
+  {
+    "id": "U22",
+    "name": "Cross-customer account deep link displays error",
+    "status": "PASS"
+  },
+  {
+    "id": "U23",
+    "name": "Log out, protected direct access blocked",
+    "status": "PASS"
+  },
+  {
+    "id": "U24",
+    "name": "Private banking sees only private account",
+    "status": "PASS"
+  },
+  {
+    "id": "U25",
+    "name": "Business customer and staff have distinct access",
+    "status": "PASS"
+  },
+  {
+    "id": "U26",
+    "name": "Register, verify, login, activate zero-balance account",
+    "status": "PASS"
+  },
+  {
+    "id": "U27",
+    "name": "Forgot password and reset then login",
+    "status": "PASS"
+  },
+  {
+    "id": "U28",
+    "name": "Mobile login and navigation; no page-level horizontal overflow",
+    "status": "PASS"
+  },
+  {
+    "id": "U29",
+    "name": "Mobile beneficiary and settings screens fit viewport",
+    "status": "PASS"
+  },
+  {
+    "id": "U30",
+    "name": "Desktop WCAG-tagged axe scan across 15 routes",
+    "status": "PASS"
+  },
+  {
+    "id": "U32",
+    "name": "All principal routes fit 320px viewport",
+    "status": "PASS"
+  },
+  {
+    "id": "U31",
+    "name": "No uncaught browser exceptions",
+    "status": "PASS"
+  }
+]

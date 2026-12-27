@@ -1,0 +1,38 @@
+[
+  {
+    "id": "card1",
+    "customerId": "c1001",
+    "accountId": "acc1",
+    "name": "Eichenberg Debit",
+    "last4": "4821",
+    "type": "debit",
+    "status": "active",
+    "dailyLimitMinor": 150000,
+    "online": true,
+    "international": false
+  },
+  {
+    "id": "card2",
+    "customerId": "c1002",
+    "accountId": "acc4",
+    "name": "Eichenberg Private",
+    "last4": "7802",
+    "type": "debit",
+    "status": "active",
+    "dailyLimitMinor": 500000,
+    "online": true,
+    "international": true
+  },
+  {
+    "id": "card3",
+    "customerId": "c1003",
+    "accountId": "acc5",
+    "name": "Eichenberg Business",
+    "last4": "3905",
+    "type": "debit",
+    "status": "active",
+    "dailyLimitMinor": 300000,
+    "online": true,
+    "international": true
+  }
+]

@@ -1,0 +1,411 @@
+{
+  "results": [
+    {
+      "name": "Searchable multi-select and grouped currency",
+      "width": 1440,
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "name": "Searchable single beneficiary selection",
+      "width": 1440,
+      "lang": "en",
+      "pass": false,
+      "detail": "TimeoutError: locator.fill: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('beneficiary-combo')\u001b[22m\n\u001b[2m    - locator resolved to <input value=\"\" role=\"combobox\" aria-expanded=\"false\" id=\"beneficiary-combo\" aria-autocomplete=\"list\" placeholder=\"Search options\" data-testid=\"beneficiary-combo\"/>\u001b[22m\n\u001b[2m    - fill(\"Klaus\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and editable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying fill action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to b"
+    },
+    {
+      "name": "Searchable multi-select and grouped currency",
+      "width": 390,
+      "lang": "de",
+      "pass": true
+    },
+    {
+      "name": "Searchable multi-select and grouped currency",
+      "width": 320,
+      "lang": "de",
+      "pass": true
+    },
+    {
+      "name": "Searchable multi-select and grouped currency",
+      "width": 768,
+      "lang": "en",
+      "pass": true
+    }
+  ],
+  "states": [
+    {
+      "name": "dashboard",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "dashboard-edit",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "transaction-advanced",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "date-picker",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "activity-stream",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "document-centre",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "upload-dialog",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "nested-dialog",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-list",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-detail",
+      "width": 1440,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 1440,
+      "heading": "mobile-demo-1440.txt",
+      "errors": []
+    },
+    {
+      "name": "dashboard",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Willkommen, Anna.",
+      "errors": []
+    },
+    {
+      "name": "dashboard-edit",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Willkommen, Anna.",
+      "errors": []
+    },
+    {
+      "name": "transaction-advanced",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "date-picker",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "activity-stream",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "document-centre",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "upload-dialog",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "nested-dialog",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "document-list",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "document-detail",
+      "width": 390,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 390,
+      "heading": "mobile-demo-390.txt",
+      "errors": []
+    },
+    {
+      "name": "dashboard",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Willkommen, Anna.",
+      "errors": []
+    },
+    {
+      "name": "dashboard-edit",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Willkommen, Anna.",
+      "errors": []
+    },
+    {
+      "name": "transaction-advanced",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "date-picker",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "activity-stream",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Umsätze",
+      "errors": []
+    },
+    {
+      "name": "document-centre",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "upload-dialog",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "nested-dialog",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "document-list",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "Dokumentencenter",
+      "errors": []
+    },
+    {
+      "name": "document-detail",
+      "width": 320,
+      "lang": "de",
+      "pass": true,
+      "scrollWidth": 320,
+      "heading": "mobile-demo-320.txt",
+      "errors": []
+    },
+    {
+      "name": "dashboard",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "dashboard-edit",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Welcome, Anna.",
+      "errors": []
+    },
+    {
+      "name": "transaction-advanced",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "date-picker",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "activity-stream",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Transactions",
+      "errors": []
+    },
+    {
+      "name": "document-centre",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "upload-dialog",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "nested-dialog",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-list",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "Document centre",
+      "errors": []
+    },
+    {
+      "name": "document-detail",
+      "width": 768,
+      "lang": "en",
+      "pass": true,
+      "scrollWidth": 768,
+      "heading": "mobile-demo-768.txt",
+      "errors": []
+    }
+  ],
+  "accessibility": [
+    {
+      "width": 390,
+      "lang": "de",
+      "name": "document detail",
+      "violations": []
+    },
+    {
+      "width": 320,
+      "lang": "de",
+      "name": "document detail",
+      "violations": []
+    }
+  ]
+}

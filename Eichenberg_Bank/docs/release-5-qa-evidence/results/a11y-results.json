@@ -1,0 +1,66 @@
+[
+  {
+    "route": "/payments",
+    "violations": []
+  },
+  {
+    "route": "/payments/new",
+    "violations": []
+  },
+  {
+    "route": "/payments/import",
+    "violations": []
+  },
+  {
+    "route": "/payments/2c640f49-17b2-42d3-bd03-f45bfed1233c",
+    "violations": []
+  },
+  {
+    "route": "/cards",
+    "violations": []
+  },
+  {
+    "route": "/mandates",
+    "violations": []
+  },
+  {
+    "route": "/disputes",
+    "violations": []
+  },
+  {
+    "route": "/payment-messages (XML detail)",
+    "violations": []
+  },
+  {
+    "route": "/operations",
+    "violations": []
+  },
+  {
+    "route": "/operations / schedule",
+    "violations": []
+  },
+  {
+    "route": "/operations / mandates",
+    "violations": []
+  },
+  {
+    "route": "/operations / disputes",
+    "violations": []
+  },
+  {
+    "route": "/operations / reconcile",
+    "violations": []
+  },
+  {
+    "route": "/operations / audit",
+    "violations": []
+  },
+  {
+    "route": "/payment-messages",
+    "violations": []
+  },
+  {
+    "route": "/customer-reviews",
+    "violations": []
+  }
+]

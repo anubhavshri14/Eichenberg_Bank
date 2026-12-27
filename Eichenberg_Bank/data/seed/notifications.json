@@ -1,0 +1,18 @@
+[
+  {
+    "id": "n1",
+    "customerId": "c1001",
+    "title": "Statement available",
+    "body": "Your December account statement is available in Accounts.",
+    "date": "2026-12-24",
+    "read": false
+  },
+  {
+    "id": "n2",
+    "customerId": "c1001",
+    "title": "Security reminder",
+    "body": "Never use real credentials in the Eichenberg simulation.",
+    "date": "2026-12-20",
+    "read": false
+  }
+]

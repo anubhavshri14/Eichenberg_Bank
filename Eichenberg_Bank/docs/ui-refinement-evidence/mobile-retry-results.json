@@ -1,0 +1,326 @@
+{
+  "states": [
+    {
+      "label": "en-390-retail-customer-dashboard",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Welcome, Anna.",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-accounts",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Your accounts",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-accounts-acc1",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Everyday account",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-transactions",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Transactions",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-all",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-queued",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-review",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-scheduled",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-standing",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-settled",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Payments",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-new",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "New payment",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-import",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Import payment XML",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-payments-demo-payment-1",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Max Mustermann",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-cards",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Cards",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-mandates",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Direct debits",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-disputes",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Card disputes",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-beneficiaries",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Beneficiaries",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-messages",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Messages",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-settings",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Settings",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-security",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Security centre",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-products",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-products-overview",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-products-goals",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-products-deposits",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    },
+    {
+      "label": "en-390-retail-customer-products-loans",
+      "pass": true,
+      "width": 390,
+      "scrollWidth": 390,
+      "heading": "Financial products",
+      "stale": false,
+      "brokenImages": [],
+      "errors": [],
+      "bad": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "retail.customer demo selection",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retail.customer login & MFA",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-390-retail-customer balance hide",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-390-retail-customer balance show",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-390-retail-customer mobile menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en-390-retail-customer mobile menu close",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "accessibility": [],
+  "pageErrors": [],
+  "badResponses": [],
+  "failures": []
+}

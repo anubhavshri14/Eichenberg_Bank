@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/runtime/
+.env
+*.log
+test-results/
+playwright-report/
+
+data/runtime-*/

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P01",
+    "name": "Fresh independent directory is seeded",
+    "status": "PASS"
+  },
+  {
+    "id": "P02",
+    "name": "Write modified customer state and beneficiary",
+    "status": "PASS"
+  },
+  {
+    "id": "P03",
+    "name": "Actual server restart preserves state, JWT secret, and session",
+    "status": "PASS"
+  },
+  {
+    "id": "P04",
+    "name": "Isolated DATA_DIR has original data and rejects other instance token",
+    "status": "PASS"
+  },
+  {
+    "id": "P05",
+    "name": "Short-lived access token expires; rotating refresh restores API access",
+    "status": "PASS"
+  },
+  {
+    "id": "P06",
+    "name": "Pending registration resumes with matching credentials",
+    "status": "PASS"
+  }
+]

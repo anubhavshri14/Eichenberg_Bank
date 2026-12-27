@@ -1,0 +1,597 @@
+[
+  {
+    "name": "Health",
+    "path": "/api/health",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Rates",
+    "path": "/api/public/rates",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "OpenAPI",
+    "path": "/openapi.json",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Swagger entry",
+    "path": "/docs/",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /",
+    "path": "/",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /personal",
+    "path": "/personal",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /private",
+    "path": "/private",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /business",
+    "path": "/business",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /currency",
+    "path": "/currency",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /help",
+    "path": "/help",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /login",
+    "path": "/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /register",
+    "path": "/register",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /forgot-password",
+    "path": "/forgot-password",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /dashboard",
+    "path": "/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /products",
+    "path": "/products",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /corporate",
+    "path": "/corporate",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Frontend route or asset /images/eichenberg-architecture.webp",
+    "path": "/images/eichenberg-architecture.webp",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Unauthenticated accounts",
+    "path": "/api/accounts",
+    "status": 401,
+    "expected": 401,
+    "pass": true
+  },
+  {
+    "name": "retail.customer login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/me",
+    "path": "/api/me",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/dashboard",
+    "path": "/api/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/accounts",
+    "path": "/api/accounts",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/accounts/acc1",
+    "path": "/api/accounts/acc1",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/transactions",
+    "path": "/api/transactions",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/beneficiaries",
+    "path": "/api/beneficiaries",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/notifications",
+    "path": "/api/notifications",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/me/security",
+    "path": "/api/me/security",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/payments",
+    "path": "/api/payments",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/payments/demo-payment-1",
+    "path": "/api/payments/demo-payment-1",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/payment-messages",
+    "path": "/api/payment-messages",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/iso/versions",
+    "path": "/api/iso/versions",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/cards",
+    "path": "/api/cards",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/mandates",
+    "path": "/api/mandates",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/disputes",
+    "path": "/api/disputes",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "retail.customer read /api/products/overview",
+    "path": "/api/products/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Reject retail access to staff ops",
+    "path": "/api/ops/summary",
+    "status": 403,
+    "expected": 403,
+    "pass": true
+  },
+  {
+    "name": "Reject retail access to corporate",
+    "path": "/api/corporate/overview",
+    "status": 403,
+    "expected": 403,
+    "pass": true
+  },
+  {
+    "name": "PDF statement",
+    "path": "/api/accounts/acc1/statement",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ISO statement",
+    "path": "/api/accounts/acc1/iso-statement",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "CSV transactions",
+    "path": "/api/transactions/export",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "private.customer login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "private.customer MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "private.customer read /api/dashboard",
+    "path": "/api/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "private.customer read /api/accounts",
+    "path": "/api/accounts",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "private.customer read /api/products/overview",
+    "path": "/api/products/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.customer login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.customer MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.customer read /api/dashboard",
+    "path": "/api/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.customer read /api/accounts",
+    "path": "/api/accounts",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.customer read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.maker login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.maker MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.maker read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.checker login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.checker MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.checker read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.approver login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.approver MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.approver read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.viewer login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.viewer MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.viewer read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.other login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.other MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "business.other read /api/corporate/overview",
+    "path": "/api/corporate/overview",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "advisor login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "advisor MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "advisor read /api/dashboard",
+    "path": "/api/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "advisor read /api/ops/customers",
+    "path": "/api/ops/customers",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "Reject advisor access to ops payments",
+    "path": "/api/ops/payments",
+    "status": 403,
+    "expected": 403,
+    "pass": true
+  },
+  {
+    "name": "ops.admin login",
+    "path": "/api/auth/login",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin MFA",
+    "path": "/api/auth/verify",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/dashboard",
+    "path": "/api/dashboard",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/summary",
+    "path": "/api/ops/summary",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/payments",
+    "path": "/api/ops/payments",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/messages",
+    "path": "/api/ops/messages",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/mandates",
+    "path": "/api/ops/mandates",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/disputes",
+    "path": "/api/ops/disputes",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/customers",
+    "path": "/api/ops/customers",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/reconciliation",
+    "path": "/api/ops/reconciliation",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/audit",
+    "path": "/api/ops/audit",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/corporate",
+    "path": "/api/ops/corporate",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/products",
+    "path": "/api/ops/products",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  },
+  {
+    "name": "ops.admin read /api/ops/products/reconciliation",
+    "path": "/api/ops/products/reconciliation",
+    "status": 200,
+    "expected": 200,
+    "pass": true
+  }
+]

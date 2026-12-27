@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Sign in, demo picker and MFA",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Transaction search",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "CSV export",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "PDF export",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "SEPA payment quote/review",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "SEPA payment authorization",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "German locale persists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Sign out",
+    "pass": true,
+    "detail": ""
+  }
+]

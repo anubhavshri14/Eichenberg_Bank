@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fund1",
+    "name": "Eichenberg Global Equity Demo",
+    "type": "Equity basket",
+    "priceMinor": 12450,
+    "currency": "EUR",
+    "risk": "Growth"
+  },
+  {
+    "id": "fund2",
+    "name": "Eichenberg Euro Bond Demo",
+    "type": "Bond basket",
+    "priceMinor": 9870,
+    "currency": "EUR",
+    "risk": "Moderate"
+  },
+  {
+    "id": "fund3",
+    "name": "Eichenberg Balanced Demo",
+    "type": "Mixed basket",
+    "priceMinor": 10125,
+    "currency": "EUR",
+    "risk": "Moderate"
+  }
+]

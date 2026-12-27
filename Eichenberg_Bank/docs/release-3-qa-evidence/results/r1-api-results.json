@@ -1,0 +1,397 @@
+[
+  {
+    "id": "A01",
+    "name": "Seed reset is authorized locally",
+    "status": "PASS"
+  },
+  {
+    "id": "A02",
+    "name": "Health and release metadata",
+    "status": "PASS"
+  },
+  {
+    "id": "A03",
+    "name": "Public illustrative currency rates",
+    "status": "PASS"
+  },
+  {
+    "id": "A04",
+    "name": "Swagger UI route reachable",
+    "status": "PASS"
+  },
+  {
+    "id": "A05",
+    "name": "OpenAPI schema and endpoints",
+    "status": "PASS"
+  },
+  {
+    "id": "A06",
+    "name": "Unknown API route returns 404 JSON",
+    "status": "PASS"
+  },
+  {
+    "id": "A07",
+    "name": "Reset without key is forbidden",
+    "status": "PASS"
+  },
+  {
+    "id": "A08",
+    "name": "Protected API requires authentication",
+    "status": "PASS"
+  },
+  {
+    "id": "A09",
+    "name": "Invalid bearer token rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A10",
+    "name": "Missing fields return validation errors",
+    "status": "PASS"
+  },
+  {
+    "id": "A11",
+    "name": "Malformed JSON returns 400",
+    "status": "PASS"
+  },
+  {
+    "id": "A12",
+    "name": "Wrong password rejected without token",
+    "status": "PASS"
+  },
+  {
+    "id": "A13",
+    "name": "Unknown username rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A14",
+    "name": "Successful credentials require MFA",
+    "status": "PASS"
+  },
+  {
+    "id": "A15",
+    "name": "Invalid OTP rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A16",
+    "name": "Valid OTP issues token and HttpOnly refresh cookie",
+    "status": "PASS"
+  },
+  {
+    "id": "A17",
+    "name": "OTP replay rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A18",
+    "name": "Retail profile; credentials not exposed",
+    "status": "PASS"
+  },
+  {
+    "id": "A19",
+    "name": "Private user logs in independently",
+    "status": "PASS"
+  },
+  {
+    "id": "A20",
+    "name": "Admin role login",
+    "status": "PASS"
+  },
+  {
+    "id": "A21",
+    "name": "Dashboard totals and available funds consistent",
+    "status": "PASS"
+  },
+  {
+    "id": "A22",
+    "name": "Owned accounts only",
+    "status": "PASS"
+  },
+  {
+    "id": "A23",
+    "name": "Private account isolated",
+    "status": "PASS"
+  },
+  {
+    "id": "A24",
+    "name": "Cross-customer account read denied",
+    "status": "PASS"
+  },
+  {
+    "id": "A25",
+    "name": "Owned account detail",
+    "status": "PASS"
+  },
+  {
+    "id": "A26",
+    "name": "Staff cannot see customer accounts",
+    "status": "PASS"
+  },
+  {
+    "id": "A27",
+    "name": "Transaction first page and total",
+    "status": "PASS"
+  },
+  {
+    "id": "A28",
+    "name": "Pagination second page nonoverlap",
+    "status": "PASS"
+  },
+  {
+    "id": "A29",
+    "name": "Search is case insensitive",
+    "status": "PASS"
+  },
+  {
+    "id": "A30",
+    "name": "Account filtering",
+    "status": "PASS"
+  },
+  {
+    "id": "A31",
+    "name": "Foreign account transaction filter denied",
+    "status": "PASS"
+  },
+  {
+    "id": "A32",
+    "name": "Pending status filter",
+    "status": "PASS"
+  },
+  {
+    "id": "A33",
+    "name": "Date range inclusive",
+    "status": "PASS"
+  },
+  {
+    "id": "A34",
+    "name": "Reversed date range rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A35",
+    "name": "Invalid date validation",
+    "status": "PASS"
+  },
+  {
+    "id": "A36",
+    "name": "Negative page rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A37",
+    "name": "Invalid sort and oversized page rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A38",
+    "name": "Date ascending order",
+    "status": "PASS"
+  },
+  {
+    "id": "A39",
+    "name": "Category filter",
+    "status": "PASS"
+  },
+  {
+    "id": "A40",
+    "name": "No matches returns empty list",
+    "status": "PASS"
+  },
+  {
+    "id": "A41",
+    "name": "Filtered CSV export includes only selected transaction",
+    "status": "PASS"
+  },
+  {
+    "id": "A42",
+    "name": "PDF statement has valid signature",
+    "status": "PASS"
+  },
+  {
+    "id": "A43",
+    "name": "Cross-customer PDF denied",
+    "status": "PASS"
+  },
+  {
+    "id": "A44",
+    "name": "Initial beneficiaries isolated",
+    "status": "PASS"
+  },
+  {
+    "id": "A45",
+    "name": "Create beneficiary persists with unverified status",
+    "status": "PASS"
+  },
+  {
+    "id": "A46",
+    "name": "Duplicate beneficiary rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A47",
+    "name": "Malformed IBAN rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A48",
+    "name": "IBAN and country mismatch rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A49",
+    "name": "Edit beneficiary",
+    "status": "PASS"
+  },
+  {
+    "id": "A50",
+    "name": "Other customer cannot edit/delete beneficiary",
+    "status": "PASS"
+  },
+  {
+    "id": "A51",
+    "name": "Verification challenge created",
+    "status": "PASS"
+  },
+  {
+    "id": "A52",
+    "name": "Wrong beneficiary OTP rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A53",
+    "name": "Verification updates status",
+    "status": "PASS"
+  },
+  {
+    "id": "A54",
+    "name": "IBAN change invalidates verification",
+    "status": "PASS"
+  },
+  {
+    "id": "A55",
+    "name": "Delete removes beneficiary",
+    "status": "PASS"
+  },
+  {
+    "id": "A56",
+    "name": "Concurrent duplicate writes serialized",
+    "status": "PASS"
+  },
+  {
+    "id": "A57",
+    "name": "Notification list and unread count",
+    "status": "PASS"
+  },
+  {
+    "id": "A58",
+    "name": "Read notification updates dashboard",
+    "status": "PASS"
+  },
+  {
+    "id": "A59",
+    "name": "Cross-customer notification write denied",
+    "status": "PASS"
+  },
+  {
+    "id": "A60",
+    "name": "Profile update persists and reflects /me",
+    "status": "PASS"
+  },
+  {
+    "id": "A61",
+    "name": "Incorrect current password rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A62",
+    "name": "Duplicate registration rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A63",
+    "name": "Reject registration with no terms acceptance",
+    "status": "PASS"
+  },
+  {
+    "id": "A64",
+    "name": "Reject weak registration password",
+    "status": "PASS"
+  },
+  {
+    "id": "A65",
+    "name": "Registration creates pending verification",
+    "status": "PASS"
+  },
+  {
+    "id": "A66",
+    "name": "Pending user cannot log in",
+    "status": "PASS"
+  },
+  {
+    "id": "A67",
+    "name": "Activate synthetic account via OTP",
+    "status": "PASS"
+  },
+  {
+    "id": "A68",
+    "name": "Password reset unknown returns generic success",
+    "status": "PASS"
+  },
+  {
+    "id": "A69",
+    "name": "Password reset challenge for known user",
+    "status": "PASS"
+  },
+  {
+    "id": "A70",
+    "name": "Reset password and revoke older session",
+    "status": "PASS"
+  },
+  {
+    "id": "A71",
+    "name": "Refresh rotates cookie, previous token invalid",
+    "status": "PASS"
+  },
+  {
+    "id": "A72",
+    "name": "Security history and sessions accessible",
+    "status": "PASS"
+  },
+  {
+    "id": "A73",
+    "name": "Reject self session revocation",
+    "status": "PASS"
+  },
+  {
+    "id": "A74",
+    "name": "Revoke other session and deny access",
+    "status": "PASS"
+  },
+  {
+    "id": "A75",
+    "name": "Password change works and old password rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "A76",
+    "name": "Logout revokes access and refresh",
+    "status": "PASS"
+  },
+  {
+    "id": "A77",
+    "name": "Account locks after five failed attempts",
+    "status": "PASS"
+  },
+  {
+    "id": "A78",
+    "name": "OTP challenge limits invalid attempts",
+    "status": "PASS"
+  },
+  {
+    "id": "A79",
+    "name": "Seed reset restores all state and invalidates sessions",
+    "status": "PASS"
+  }
+]

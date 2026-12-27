@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Analytics matches independent sum",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytics accepts filters",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Analytics requires auth",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Initial rich note empty",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Rich note update",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Rich note persisted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Cross-tenant note rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject executable payload structure",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject oversized text",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Fixture guarded without key",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "2000 deterministic records",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Large pagination",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "No overlaps",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Fixture keeps booked balance",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reconciliation still balanced",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Fixture repeat deterministic",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reject fixture cap",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Fault key guard",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Fault configuration",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "One-shot 503",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Next GET normal",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "429 Retry-After",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Bounded delay and success",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Faults cannot target writes/auth",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Clear active faults",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "OpenAPI includes P1 routes",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reset restores seed",
+    "pass": true,
+    "detail": ""
+  }
+]

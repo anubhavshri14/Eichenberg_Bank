@@ -1,0 +1,205 @@
+{
+  "checks": [
+    {
+      "name": "Seed API contains rejected payment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejected seed reason and terminal status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Other customer cannot access rejected payment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All supported status filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejected filter shows only rejected seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejected row amount and badge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejected filter works with search and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Search by EndToEndId within rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejected detail reason and reference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Create real draft",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Payment authorization challenge",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Real payment queued and reserved",
+      "pass": true,
+      "detail": "\"queued\""
+    },
+    {
+      "name": "In clearing filter shows newly queued payment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Operations rejection returns rejected status",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rejection releases reservation without booked debit",
+      "pass": true,
+      "detail": "[1250050,1250050,1237550,1237550]"
+    },
+    {
+      "name": "Refresh after operations rejection updates filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Draft filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Scheduled filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Standing orders filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Cancelled filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Returned filter and empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Settled filter remains functional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "en 1440px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "en 1280px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "en 1024px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "en 768px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "en 390px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "en 320px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 1440px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 1280px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 1024px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 768px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 390px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "de 320px aligned profile and payment filters",
+      "pass": true,
+      "detail": "{\"chevronDelta\":0,\"buttonDelta\":0,\"nameDelta\":0,\"overflow\":0,\"tabOverflow\":false,\"width\":16,\"height\":16}"
+    },
+    {
+      "name": "German rejected filter translated and functional",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard profile menu opens and chevron remains centered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Profile menu closes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Existing logout behavior preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught page errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": []
+}

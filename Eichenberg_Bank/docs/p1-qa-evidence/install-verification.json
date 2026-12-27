@@ -1,0 +1,28 @@
+{
+  "npmInstallFromLocalCache": "passed",
+  "packageCount": 235,
+  "normalNpmStart": "passed",
+  "typescriptAndViteBuild": "passed",
+  "health": {
+    "status": "ok",
+    "release": "5.0.0",
+    "storage": "json",
+    "simulation": true
+  },
+  "fixturesWithoutOptIn": {
+    "code": "qa_mode_disabled",
+    "message": "Start a dedicated loopback instance with DEMO_QA_MODE=1."
+  },
+  "faultsWithoutOptIn": {
+    "code": "qa_mode_disabled",
+    "message": "Start a dedicated loopback instance with DEMO_QA_MODE=1."
+  },
+  "standaloneSeed": {
+    "pairs": 12,
+    "seed": 42,
+    "generated": 24,
+    "netMinor": 0,
+    "total": 43
+  },
+  "offlineReset": "passed"
+}

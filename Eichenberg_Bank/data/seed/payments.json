@@ -1,0 +1,173 @@
+[
+  {
+    "id": "demo-payment-1",
+    "customerId": "c1001",
+    "accountId": "acc1",
+    "beneficiaryId": "ben1",
+    "debtorName": "Anna Müller",
+    "debtorIban": "DE31000000000000003000",
+    "creditorName": "Max Mustermann",
+    "creditorIban": "DE88000000000000001101",
+    "recipientAccountId": null,
+    "sourceCurrency": "EUR",
+    "currency": "EUR",
+    "amountMinor": 125000,
+    "sourceAmountMinor": 125000,
+    "feeMinor": 0,
+    "debitTotalMinor": 125000,
+    "rate": 1,
+    "availableMinor": 1237550,
+    "canFund": true,
+    "scheme": "sepa",
+    "executionDate": "2026-11-22",
+    "frequency": "once",
+    "reference": "Monthly rent",
+    "requiresReview": false,
+    "status": "settled",
+    "createdAt": "2026-11-22T09:15:00.000Z",
+    "updatedAt": "2026-11-22T09:15:00.000Z",
+    "reservedMinor": 0,
+    "instructionId": "EB-HIST-INSTR-0",
+    "endToEndId": "EB-R1-0015",
+    "transactionId": "EB-HIST-TX-0",
+    "paymentInfoId": "EB-HIST-PMT-0",
+    "initiationMessageId": "EB-HIST-PAIN-0",
+    "interbankMessageId": "EB-HIST-PACS-0",
+    "sentToClearing": true,
+    "history": [
+      {
+        "status": "draft",
+        "at": "2026-11-22T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Historical synthetic instruction"
+      },
+      {
+        "status": "queued",
+        "at": "2026-11-22T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Sent to simulated clearing"
+      },
+      {
+        "status": "settled",
+        "at": "2026-11-22T09:15:00.000Z",
+        "actorId": "u1005",
+        "note": "Historical simulated settlement"
+      }
+    ],
+    "settledOn": "2026-11-22"
+  },
+  {
+    "id": "demo-payment-2",
+    "customerId": "c1001",
+    "accountId": "acc1",
+    "beneficiaryId": "ben1",
+    "debtorName": "Anna Müller",
+    "debtorIban": "DE31000000000000003000",
+    "creditorName": "Max Mustermann",
+    "creditorIban": "DE88000000000000001101",
+    "recipientAccountId": null,
+    "sourceCurrency": "EUR",
+    "currency": "EUR",
+    "amountMinor": 125000,
+    "sourceAmountMinor": 125000,
+    "feeMinor": 0,
+    "debitTotalMinor": 125000,
+    "rate": 1,
+    "availableMinor": 1237550,
+    "canFund": true,
+    "scheme": "sepa",
+    "executionDate": "2026-12-22",
+    "frequency": "once",
+    "reference": "Monthly rent",
+    "requiresReview": false,
+    "status": "settled",
+    "createdAt": "2026-12-22T09:15:00.000Z",
+    "updatedAt": "2026-12-22T09:15:00.000Z",
+    "reservedMinor": 0,
+    "instructionId": "EB-HIST-INSTR-1",
+    "endToEndId": "EB-R1-0003",
+    "transactionId": "EB-HIST-TX-1",
+    "paymentInfoId": "EB-HIST-PMT-1",
+    "initiationMessageId": "EB-HIST-PAIN-1",
+    "interbankMessageId": "EB-HIST-PACS-1",
+    "sentToClearing": true,
+    "history": [
+      {
+        "status": "draft",
+        "at": "2026-12-22T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Historical synthetic instruction"
+      },
+      {
+        "status": "queued",
+        "at": "2026-12-22T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Sent to simulated clearing"
+      },
+      {
+        "status": "settled",
+        "at": "2026-12-22T09:15:00.000Z",
+        "actorId": "u1005",
+        "note": "Historical simulated settlement"
+      }
+    ],
+    "settledOn": "2026-12-22"
+  },
+  {
+    "id": "demo-payment-3",
+    "customerId": "c1001",
+    "accountId": "acc1",
+    "beneficiaryId": "ben1",
+    "debtorName": "Anna Müller",
+    "debtorIban": "DE31000000000000003000",
+    "creditorName": "Max Mustermann",
+    "creditorIban": "DE88000000000000001101",
+    "recipientAccountId": null,
+    "sourceCurrency": "EUR",
+    "currency": "EUR",
+    "amountMinor": 8500,
+    "sourceAmountMinor": 8500,
+    "feeMinor": 0,
+    "debitTotalMinor": 8500,
+    "rate": 1,
+    "availableMinor": 1237550,
+    "canFund": true,
+    "scheme": "sepa",
+    "executionDate": "2026-12-23",
+    "frequency": "once",
+    "reference": "Demo rejected transfer",
+    "requiresReview": false,
+    "status": "rejected",
+    "createdAt": "2026-12-23T09:15:00.000Z",
+    "updatedAt": "2026-12-23T09:15:00.000Z",
+    "reservedMinor": 0,
+    "instructionId": "EB-HIST-INSTR-2",
+    "endToEndId": "EB-R3-DECLINED",
+    "transactionId": "EB-HIST-TX-2",
+    "paymentInfoId": "EB-HIST-PMT-2",
+    "initiationMessageId": "EB-HIST-PAIN-2",
+    "interbankMessageId": "EB-HIST-PACS-2",
+    "sentToClearing": true,
+    "history": [
+      {
+        "status": "draft",
+        "at": "2026-12-23T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Historical synthetic instruction"
+      },
+      {
+        "status": "queued",
+        "at": "2026-12-23T09:15:00.000Z",
+        "actorId": "u1001",
+        "note": "Sent to simulated clearing"
+      },
+      {
+        "status": "rejected",
+        "at": "2026-12-23T09:15:00.000Z",
+        "actorId": "u1005",
+        "note": "Simulated clearing rejection"
+      }
+    ],
+    "reasonCode": "AC01"
+  }
+]

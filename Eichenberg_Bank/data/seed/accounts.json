@@ -1,0 +1,68 @@
+[
+  {
+    "id": "acc1",
+    "customerId": "c1001",
+    "name": "Everyday account",
+    "type": "current",
+    "iban": "DE31 0000 0000 0000 0030 00",
+    "currency": "EUR",
+    "balanceMinor": 1250050,
+    "availableMinor": 1237550,
+    "status": "active"
+  },
+  {
+    "id": "acc2",
+    "customerId": "c1001",
+    "name": "Premium savings",
+    "type": "savings",
+    "iban": "DE47 0000 0000 0000 0098 90",
+    "currency": "EUR",
+    "balanceMinor": 4000000,
+    "availableMinor": 4000000,
+    "status": "active"
+  },
+  {
+    "id": "acc3",
+    "customerId": "c1001",
+    "name": "Global wallet",
+    "type": "wallet",
+    "iban": "DE92 0000 0000 0000 0081 10",
+    "currency": "USD",
+    "balanceMinor": 540000,
+    "availableMinor": 540000,
+    "status": "active"
+  },
+  {
+    "id": "acc4",
+    "customerId": "c1002",
+    "name": "Private current account",
+    "type": "current",
+    "iban": "DE97 0000 0000 0000 0054 01",
+    "currency": "EUR",
+    "balanceMinor": 25000000,
+    "availableMinor": 25000000,
+    "status": "active"
+  },
+  {
+    "id": "acc5",
+    "customerId": "c1003",
+    "name": "Business current account",
+    "type": "business",
+    "iban": "DE68 0000 0000 0000 0033 04",
+    "currency": "EUR",
+    "balanceMinor": 7250000,
+    "availableMinor": 7250000,
+    "status": "active"
+  },
+  {
+    "id": "acc6",
+    "customerId": "c1004",
+    "name": "Business current account",
+    "type": "business",
+    "iban": "DE73 0000 0000 0000 0033 11",
+    "currency": "EUR",
+    "balanceMinor": 2500000,
+    "availableMinor": 2500000,
+    "status": "active"
+  }
+]

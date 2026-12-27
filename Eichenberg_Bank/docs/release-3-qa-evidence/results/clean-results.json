@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Clean npm install succeeds, package-lock honored and required libraries installed",
+    "status": "PASS"
+  },
+  {
+    "name": "Clean npm start type-checks/builds, serves production HTML, seeds JSON",
+    "status": "PASS"
+  },
+  {
+    "name": "Clean retail/admin login, historical ISO message validation and reconciliation",
+    "status": "PASS"
+  }
+]

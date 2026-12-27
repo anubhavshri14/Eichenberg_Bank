@@ -1,0 +1,38 @@
+[
+  {
+    "id": "demo-journal-1",
+    "reference": "demo-payment-1",
+    "kind": "settlement",
+    "currency": "EUR",
+    "createdAt": "2026-11-22T09:15:00.000Z",
+    "entries": [
+      {
+        "accountId": "acc1",
+        "transactionId": "txn015",
+        "amountMinor": -125000
+      },
+      {
+        "accountId": "clearing:EUR",
+        "amountMinor": 125000
+      }
+    ]
+  },
+  {
+    "id": "demo-journal-2",
+    "reference": "demo-payment-2",
+    "kind": "settlement",
+    "currency": "EUR",
+    "createdAt": "2026-12-22T09:15:00.000Z",
+    "entries": [
+      {
+        "accountId": "acc1",
+        "transactionId": "txn003",
+        "amountMinor": -125000
+      },
+      {
+        "accountId": "clearing:EUR",
+        "amountMinor": 125000
+      }
+    ]
+  }
+]

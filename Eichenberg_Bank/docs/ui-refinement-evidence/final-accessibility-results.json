@@ -1,0 +1,74 @@
+[
+  {
+    "path": "/",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/personal",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/private",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/business",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/currency",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/help",
+    "w": 1440,
+    "lang": "en",
+    "violations": []
+  },
+  {
+    "path": "/",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  },
+  {
+    "path": "/personal",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  },
+  {
+    "path": "/private",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  },
+  {
+    "path": "/business",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  },
+  {
+    "path": "/currency",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  },
+  {
+    "path": "/help",
+    "w": 390,
+    "lang": "de",
+    "violations": []
+  }
+]

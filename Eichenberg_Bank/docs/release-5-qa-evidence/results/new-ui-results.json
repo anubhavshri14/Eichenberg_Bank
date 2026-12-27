@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Corporate owner access, professional treasury overview and demo roles",
+    "status": "PASS"
+  },
+  {
+    "name": "Owner edits policy and shows payroll totals",
+    "status": "PASS"
+  },
+  {
+    "name": "Maker dashboard and no direct legacy transfer navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "Create two-row batch draft with live control sum, export pain.001",
+    "status": "PASS"
+  },
+  {
+    "name": "Checker performs independent MFA, maker cannot self approve",
+    "status": "PASS"
+  },
+  {
+    "name": "Second approver stage",
+    "status": "PASS"
+  },
+  {
+    "name": "Maker releases approved batch and confirms reserved items",
+    "status": "PASS"
+  },
+  {
+    "name": "Admin corporate operations settlement and reconciliation",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer receives valid aggregate pain.002 and ledger reconciliation",
+    "status": "PASS"
+  },
+  {
+    "name": "XML import interface validates valid multitransfer and creates draft",
+    "status": "PASS"
+  },
+  {
+    "name": "Payroll prepares employee roster and saves batch; audit view shows events",
+    "status": "PASS"
+  },
+  {
+    "name": "Other company cannot see first company batch; viewer read-only",
+    "status": "PASS"
+  },
+  {
+    "name": "Retail product overview and role-specific navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "Savings goal creation, funding, withdrawal reflected in progress",
+    "status": "PASS"
+  },
+  {
+    "name": "Fixed deposit quote and confirmation debit create active deposit",
+    "status": "PASS"
+  },
+  {
+    "name": "Loan calculator, schedule, confirmed application, pending decision",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations loan approval & disbursement and deposit maturity",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer sees matured deposit and makes loan repayment with CSV schedule",
+    "status": "PASS"
+  },
+  {
+    "name": "Private client preview buy, execute, position and trade history",
+    "status": "PASS"
+  },
+  {
+    "name": "Private client sell and admin price update, ledger reconciliation",
+    "status": "PASS"
+  },
+  {
+    "name": "German localization and responsive tablet/mobile layout",
+    "status": "PASS"
+  },
+  {
+    "name": "No uncaught browser errors",
+    "status": "PASS"
+  },
+  {
+    "name": "WCAG A/AA automated axe scans for new screens",
+    "status": "PASS"
+  }
+]

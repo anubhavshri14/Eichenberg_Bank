@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Public landing and login preserve premium brand and layout",
+    "status": "PASS"
+  },
+  {
+    "name": "Retail login, dashboard quick action and matching design tokens",
+    "status": "PASS"
+  },
+  {
+    "name": "New SEPA instant form quote, review, and draft creation",
+    "status": "PASS"
+  },
+  {
+    "name": "Payment OTP reject wrong then successful instant settlement",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer message inspection validates XSD and downloads XML",
+    "status": "PASS"
+  },
+  {
+    "name": "Account details download actual camt.053 and camt.052 files",
+    "status": "PASS"
+  },
+  {
+    "name": "Create standard SEPA queued for operations",
+    "status": "PASS"
+  },
+  {
+    "name": "Payment search and filter show only expected record",
+    "status": "PASS"
+  },
+  {
+    "name": "Import UI validates bad XML and correct sample XML",
+    "status": "PASS"
+  },
+  {
+    "name": "Standing order schedule and cancellation UI",
+    "status": "PASS"
+  },
+  {
+    "name": "International FX form, verified beneficiary, fee and staff review state",
+    "status": "PASS"
+  },
+  {
+    "name": "Queued SEPA customer cancellation request",
+    "status": "PASS"
+  },
+  {
+    "name": "Authorize weekly standing order for scheduled operations run",
+    "status": "PASS"
+  },
+  {
+    "name": "Card screen freeze/unfreeze and reject frozen simulated purchase",
+    "status": "PASS"
+  },
+  {
+    "name": "Card limits and successful card purchase",
+    "status": "PASS"
+  },
+  {
+    "name": "Issue virtual card and access selected card controls",
+    "status": "PASS"
+  },
+  {
+    "name": "Create and sign direct debit mandate",
+    "status": "PASS"
+  },
+  {
+    "name": "Submit dispute against own card transaction",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer cannot navigate to operations; German new screens",
+    "status": "PASS"
+  },
+  {
+    "name": "Customer mobile new pages at 390px and 320px: no viewport overflow",
+    "status": "PASS"
+  },
+  {
+    "name": "WCAG-tagged axe scans on customer release 2–3 routes",
+    "status": "PASS"
+  },
+  {
+    "name": "Private recipient login shows credited internal payment",
+    "status": "PASS"
+  },
+  {
+    "name": "Administrator operations queue retains selected styling",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations settle customer standard payment with decision note",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations approve and settle international transfer",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations approve queued cancellation request and release hold",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations run weekly standing order and prevent duplicate run",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations process direct debit collection",
+    "status": "PASS"
+  },
+  {
+    "name": "Resolve card dispute refund from operations",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations reconciliation and audit UI",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations ISO Message Explorer filters and XSD validation",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations customer review save",
+    "status": "PASS"
+  },
+  {
+    "name": "Operations mobile and German navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "WCAG-tagged axe scans on operations pages and tabs",
+    "status": "PASS"
+  },
+  {
+    "name": "Advisor has customer review only, no operations navigation or final approval",
+    "status": "PASS"
+  },
+  {
+    "name": "No uncaught browser exceptions",
+    "status": "PASS"
+  },
+  {
+    "name": "No automated axe WCAG A/AA violations in scanned release 2–3 states",
+    "status": "PASS"
+  }
+]

@@ -1,6 +1,8 @@
 // @ts-check
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig } from '@playwright/test';
+
 export default defineConfig({
+
   testDir: './tests',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
@@ -8,16 +10,24 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: 'html',
   use: {
-   trace: 'on-first-retry',
+    baseURL: 'http://127.0.0.1:3000',
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
+    headless: false,
+    launchOptions: {
+      args: ['--start-maximized']
+    }
   },
+
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'],
+      use: {
+        browserName: 'chromium',
+        viewport: null,
         channel: 'chrome',
-        headless: false,
-       },
+      },
     },
   ],
 });
-

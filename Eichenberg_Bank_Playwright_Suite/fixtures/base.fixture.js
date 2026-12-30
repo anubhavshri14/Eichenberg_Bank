@@ -4,9 +4,12 @@ import { LoginPage } from '../pages/authentication/LoginPage';
 import { HelpPage } from '../pages/public/HelpPage';
 import { DashboardPage } from '../pages/banking/DashboardPage';
 import { AccountsPage } from '../pages/banking/AccountsPage';
-import { TransactionsPage } from '../pages/banking/TransactionsPage'
+import { TransactionsPage } from '../pages/banking/TransactionsPage';
+import { PaymentsPage } from '../pages/banking/PaymentsPage';
+import { NewPaymentPage } from '../pages/banking/NewPaymentPage';
+import { AccountDetailsPage } from '../pages/banking/AccountDetailsPage';
 import { Sidebar } from '../components/Sidebar';
-import { PaymentsPage } from '../pages/banking/PaymentsPage.js'
+import { Header } from '../components/Header';
 export const test = base.extend({
     homePage: async ({ page }, use) => {
         const homePage = new HomePage(page);
@@ -32,13 +35,26 @@ export const test = base.extend({
         const transactionsPage = new TransactionsPage(page);
         await use(transactionsPage)
     },
+    paymentsPage: async ({ page }, use) => {
+        const paymentsPage = new PaymentsPage(page)
+        await use(paymentsPage)
+    },
+    accountDetailsPage: async ({ page }, use) => {
+        const accountDetailsPage = new AccountDetailsPage(page)
+        await use(accountDetailsPage)
+    },
+    newPaymentPage: async ({ page }, use) => {
+        const newPaymentPage = new NewPaymentPage(page)
+        await use(newPaymentPage)
+    },
     sidebar: async ({ page }, use) => {
         const sidebar = new Sidebar(page)
         await use(sidebar)
     },
-    paymentsPage: async ({ page }, use) => {
-        const paymentsPage = new PaymentsPage(page)
-        await use(paymentsPage)
+    header: async ({ page }, use) => {
+        const header = new Header(page)
+        await use(header)
     }
+
 });
 export { expect };

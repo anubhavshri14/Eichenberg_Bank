@@ -8,6 +8,9 @@ import { TransactionsPage } from '../pages/banking/TransactionsPage';
 import { PaymentsPage } from '../pages/banking/PaymentsPage';
 import { NewPaymentPage } from '../pages/banking/NewPaymentPage';
 import { AccountDetailsPage } from '../pages/banking/AccountDetailsPage';
+import { DocumentPage } from '../pages/public/DocumentPage';
+import { CardPage } from '../pages/public/CardPage';
+import { ProductPage } from '../pages/public/ProductPage';
 import { Sidebar } from '../components/Sidebar';
 import { Header } from '../components/Header';
 export const test = base.extend({
@@ -46,6 +49,18 @@ export const test = base.extend({
     newPaymentPage: async ({ page }, use) => {
         const newPaymentPage = new NewPaymentPage(page)
         await use(newPaymentPage)
+    },
+    documentPage: async ({ page }, use) => {
+        const documentPage = new DocumentPage(page)
+        await use(documentPage)
+    },
+    cardPage: async ({ page }, use) => {
+        const cardPage = new CardPage(page)
+        await use(cardPage)
+    },
+    productPage: async ({ page }, use) => {
+        const productPage = new ProductPage(page)
+        await use(productPage)
     },
     sidebar: async ({ page }, use) => {
         const sidebar = new Sidebar(page)

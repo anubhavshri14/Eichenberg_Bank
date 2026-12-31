@@ -6,6 +6,12 @@ export class DashboardPage extends BasePage {
             .getByRole('link', { name: 'Accounts', exact: true });
         this.transactionsLink = page.getByRole('navigation')
             .getByRole('link', { name: 'Transactions', exact: true });
+        this.documentsLink = page.getByRole('navigation')
+            .getByRole('link', { name: 'Documents', exact: true });
+        this.cardsLink = page.getByRole('navigation')
+            .getByRole('link', { name: 'Cards', exact: true });
+        this.financialProductsLink = page.getByRole('navigation')
+            .getByRole('link', { name: 'Financial products', exact: true });
         this.accountBalanceWidget = page.getByTestId('widget-balance');
         this.balanceToggleBtn = this.accountBalanceWidget.getByTestId('balance-toggle');
         this.totalBalance = this.accountBalanceWidget.getByTestId('total-balance');

@@ -15,6 +15,7 @@ export class LoginPage extends BasePage {
         this.loginError = page.getByRole('alert')
         this.demoAccounts = page.locator("//details[@class='demo-details']");
         this.userRetailPrivat = page.getByRole("button", { name: 'Retail / Privat' });
+        this.userBusinessOwner = page.getByRole("button", { name: 'Business · Owner' });
         this.verifyAndContinueBtn = page.getByRole('button',{name:'Verify and continue',exact:false});
     }
 

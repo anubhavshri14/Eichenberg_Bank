@@ -11,6 +11,7 @@ test('eb-0029-native-beneficiary-selection',
             await loginPage.demoAccounts.click();
         }
         await loginPage.userRetailPrivat.click();
+         await expect(loginPage.userNameTxtBox).toHaveValue('retail.customer')
         await loginPage.signInBtn.click()
         await expect(loginPage.verifyIdentityHeading).toBeVisible();
         const otp = (await loginPage.demoCode.innerText()).trim();
@@ -23,6 +24,5 @@ test('eb-0029-native-beneficiary-selection',
         await expect(newPaymentPage.newPaymentPageHeading).toBeVisible();
         await newPaymentPage.beneficiaryDropDown.selectOption('ben1');
         await expect(newPaymentPage.beneficiaryDropDown).toHaveValue('ben1');
-
     }
 )

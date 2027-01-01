@@ -14,6 +14,8 @@ export class DashboardPage extends BasePage {
             .getByRole('link', { name: 'Financial products', exact: true });
         this.corporateBankingLink = page.getByRole('navigation')
             .getByRole('link', { name: 'Corporate banking', exact: true });
+            this.settingsLink = page.getByRole('navigation')
+            .getByRole('link', { name: 'Settings', exact: true });
         this.accountBalanceWidget = page.getByTestId('widget-balance');
         this.balanceToggleBtn = this.accountBalanceWidget.getByTestId('balance-toggle');
         this.totalBalance = this.accountBalanceWidget.getByTestId('total-balance');

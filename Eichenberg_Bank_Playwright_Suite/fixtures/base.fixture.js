@@ -12,6 +12,7 @@ import { DocumentPage } from '../pages/public/DocumentPage';
 import { CardPage } from '../pages/public/CardPage';
 import { ProductPage } from '../pages/public/ProductPage';
 import { CorporateBankingPage } from '../pages/corporate/CorporateBankingPage';
+import { SettingsPage } from '../pages/public/SettingsPage';
 import { Sidebar } from '../components/Sidebar';
 import { Header } from '../components/Header';
 export const test = base.extend({
@@ -66,6 +67,10 @@ export const test = base.extend({
     corporateBankingPage: async ({ page }, use) => {
         const corporateBankingPage = new CorporateBankingPage(page)
         await use(corporateBankingPage)
+    },
+    settingsPage: async ({ page }, use) => {
+        const settingsPage = new SettingsPage(page)
+        await use(settingsPage)
     },
     sidebar: async ({ page }, use) => {
         const sidebar = new Sidebar(page)
